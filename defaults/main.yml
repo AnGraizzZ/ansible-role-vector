@@ -1,0 +1,5 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for vector-role
+deb_url: "https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector_0.64.0-1_amd64.deb"
+log_file: "/var/log/syslog"

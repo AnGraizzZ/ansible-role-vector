@@ -1,0 +1,14 @@
+data_dir: "/var/lib/vector"
+
+sources:
+  my_logs:
+    type: "file"
+    include:
+      - "{{ log_file }}"
+
+sinks:
+  my_console:
+    type: "console"
+    inputs: ["my_logs"]
+    encoding:
+      codec: "json"
